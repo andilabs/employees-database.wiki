@@ -15,6 +15,8 @@ Shippers	3
 Suppliers	29
 ```
 
+przeczytaj krtókie wprowadzenie do komend COUNT, SUM, AVG z https://www.w3schools.com/sql/sql_count_avg_sum.asp
+
 **zadanie 1**
 
 policz wartość zamówień
@@ -23,6 +25,7 @@ policz wartość zamówień
 **zadanie 2**
 
 sprawdź liczbę dostawców
+
 
 **zadanie 3**
 
