@@ -15,16 +15,16 @@ Shippers	3
 Suppliers	29
 ```
 
-zadanie 1
+**zadanie 1**
 
 policz wartość zamówień
 
 
-zadanie 2
+**zadanie 2**
 
 sprawdź liczbę dostawców
 
-zadanie 3
+**zadanie 3**
 
 sprawdź ile średnio kosztuje produkt w tej firmie
 
